@@ -10,7 +10,7 @@ const pageHead = '<!DOCTYPE html>\n<html lang="et">\n<head>\n\t<meta charset="ut
 const pageBanner = '<img src="test.jpg" alt="Kursuse bänner">';
 const hobiPilt = '<img src="hobi.jpg" alt="Hobi pilt">';
 const pageBody = '\t<h1>Veebileht,</h1>\n\t<p>mis sisaldab tõsiseltvöetavat <a href="https://taflheim.io/">sisu</a>!</p>\n\t<p>Uus lisatud paragraaf!</p>\n\t<hr>';
-const pageLink = '\n\t<p>Vaata <a href="/vanasonad">vanasõnasid<a>!<p>';
+const pageLink = '\n\t<p>Vaata <a href="/vanasonad">vanasõnasid<a> või <a href="/hobid">hobisid<a>!<p>';
 const pageFoot = '\n</body>\n</html>'
 
 http.createServer(function(req, res) {
